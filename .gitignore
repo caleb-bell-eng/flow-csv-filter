@@ -1,0 +1,13 @@
+# caleb-bell-eng local ignores (dd796e)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.ruff_cache/
+.coverage
+*.log
+coverage.xml
